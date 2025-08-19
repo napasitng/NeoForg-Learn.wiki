@@ -1,8 +1,8 @@
 # Navigation
 - [Home](Home)
 - **Docs**
-  - [Getting Started](Docs/Getting-Started)
-  - [Configuration](Docs/Configuration)
+  - [Getting Started](Docs_Getting-Started)
+  - [Configuration](Docs_Configuration)
 - **API**
-  - [Reference](API/Reference)
-  - [Examples](API/Examples)
+  - [Reference](API_Reference)
+  - [Examples](API_Examples)
